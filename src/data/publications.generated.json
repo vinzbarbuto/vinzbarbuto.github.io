@@ -1,5 +1,27 @@
 [
   {
+    "openalexId": "W7239639458",
+    "id": "pasquale2026when",
+    "title": "When Multi-Agent Systems Meet Digital Twin",
+    "authors": "R Pasquale, S Bouguettaya, V Barbuto, C Savaglio, G Fortino",
+    "venue": "CEUR Workshop Proceedings",
+    "type": "Conference Paper",
+    "year": 2026,
+    "date": "2026-10-30",
+    "abstract": "With the rapid maturation of Digital Twin (DT) technologies, physical entities can be enhanced through advanced computational methods applied to their virtual counterparts.A typical DT consists of three core elements: a physical asset, its digital replica, and data connections linking the two. In contrast, the Multi-Agent Systems (MAS) paradigm introduces autonomous entities capable of perceiving, reasoning, and interacting within dynamic environments, thus providing a natural foundation for the development of intelligent and adaptive DT ecosystems. This paper explores the intersection between MAS and DT, with a primary focus on how intelligent agents can transform DTs from reactive entities into proactive and autonomous systems. To this end, we conduct a systematic state of the art analysis following the PRISMA methodology, aiming to identify existing methodologies, architectural designs, and application domains where MAS is integrated with DT technologies. The study is guided by a set of research questions that examine the extent to which MAS contribute to enhancing DT capabilities, as well as the current limitations and research gaps.",
+    "links": {
+      "url": "https://ceur-ws.org/Vol-4307/paper41.pdf",
+      "pdf": "https://ceur-ws.org/Vol-4307/paper41.pdf"
+    },
+    "tags": [
+      "Multi-Agent Systems",
+      "Intelligent Agents",
+      "Digital Twin",
+      "Research Gaps"
+    ],
+    "bibtex": "@inproceedings{pasquale2026when,\n  title={When Multi-Agent Systems Meet Digital Twin},\n  author={Pasquale, Rubino and Bouguettaya, Sirine and Barbuto, Vincenzo and Savaglio, Claudio and Fortino, Giancarlo},\n  booktitle={CEUR Workshop Proceedings},\n  year={2026},\n  organization={German Informatics Society}\n}"
+  },
+  {
     "openalexId": "W7225626430",
     "doi": "10.1109/swc69865.2026.11764067",
     "id": "desalegn2026edge",
