@@ -17,6 +17,11 @@ import type { CuratedPublication } from "./publications";
  */
 export const curatedPublications: CuratedPublication[] = [
     {
+        // No DOI on OpenAlex: paired with the generated record by title (everything else comes from OpenAlex)
+        title: "When Multi-Agent Systems Meet Digital Twin",
+        image: "https://res.cloudinary.com/dgec2pai8/image/upload/v1796479373/RQ3_WOA_unical_rqyamg.webp",
+    },
+    {
         // Agentic AI and Digital Twin: A Good Marriage? (everything else comes from OpenAlex)
         links: { doi: "https://doi.org/10.1109/swc69865.2026.11763958" },
         image: "https://res.cloudinary.com/dgec2pai8/image/upload/v1794404469/agentic-ai-digital-twin_lmzwez.webp",
