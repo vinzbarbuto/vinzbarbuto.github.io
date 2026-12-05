@@ -40,7 +40,7 @@ export const profile = {
         }
     ],
     socials: {
-        github: "https://github.com/vbarbuto",
+        github: "https://github.com/vinzbarbuto",
         linkedin: "https://www.linkedin.com/in/vbarbuto/",
         scholar: "https://scholar.google.com/citations?user=_-riw5YAAAAJ",
         scopus: "https://www.scopus.com/authid/detail.uri?authorId=58161584500",
